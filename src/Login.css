@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #70a3f6;
+  position: relative;
+}
+
+
+/* 登录窗口 */
+.login-card {
+  background: rgb(255, 255, 255);
+  padding: 40px;
+  border-radius: 12px;
+  width: 30%;
+  position: relative;
+  /* z-index: 1; */
+}
+
+/* 头部 */
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+
+/*登录按钮 */
+.github-box {
+  margin-bottom: 24px;
+}
+
+.github-btn{
+  width: 100%;
+  padding: 14px 20px;
+  background: #494a4c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.github-btn:hover {
+  background: #141a22;
+}
+
+.github-btn::content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.line{
+  background-color: #000;
+  margin: 20px 0; 
+}
+
+
+/* 邮箱登录表单 */
+.email-form {
+  margin: 24px 0px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-name {
+  display: flex;
+  margin: 10px 0px 5px 0px;
+  color: #000000;
+  font-size: 14px;
+}
+
+.password-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-link {
+  font-size: 12px;
+  color: #70a3f6;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.form-input::placeholder {
+  color: #9ca3af;
+}
+
+/* 登录按钮 */
+.email-btn {
+  width: 100%;
+  padding: 12px 20px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.email-btn:hover {
+  background: #2563eb;
+}
+
+/* 页脚 */
+.login-footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.login-footer p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.footer-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* 移动端适配 */
+/* @media (max-width: 768px) {
+  .login-container {
+    padding: 16px;
+    align-items: flex-start;
+    padding-top: 60px;
+  }
+
+  .login-card {
+    padding: 32px 24px;
+    margin: 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+
+  .login-title {
+    font-size: 24px;
+  }
+
+  .logo-text {
+    font-size: 20px;
+  }
+
+
+  .github-btn,
+  .email-login {
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+
+  .form-input {
+    padding: 14px 16px;
+    
+  }
+
+} */
